@@ -10,11 +10,11 @@
   },
   "routes": [
     {
-      "pattern": "wiki.xraynetwork.io/mini-apps/cardano-explorer",
+      "pattern": "wiki.xraynetwork.io/mini-apps/xray-cardano-explorer",
       "zone_name": "xraynetwork.io"
     },
     {
-      "pattern": "wiki.xraynetwork.io/mini-apps/cardano-explorer/*",
+      "pattern": "wiki.xraynetwork.io/mini-apps/xray-cardano-explorer/*",
       "zone_name": "xraynetwork.io"
     }
   ]

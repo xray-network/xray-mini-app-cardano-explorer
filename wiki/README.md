@@ -1,6 +1,6 @@
 # Cardano Explorer documentation
 
-Public URL: https://wiki.xraynetwork.io/mini-apps/cardano-explorer/
+Public URL: https://wiki.xraynetwork.io/mini-apps/xray-cardano-explorer/
 
 This independent Rspress app uses the SPECTRE docs structure, theme, and animated hero.
 Only the hero placeholder is published. Existing reference source, where present, is retained outside the published routes.
@@ -15,6 +15,6 @@ npm run build --workspaces=false
 npm run deploy --workspaces=false
 ```
 
-Development and preview use port 10018. The `wiki-xray-mini-app-cardano-explorer-docs` Worker serves `build/mini-apps/cardano-explorer`
-through its exact path and wildcard route. Rspress builds with base `/mini-apps/cardano-explorer/`; Wrangler uploads
+Development and preview use port 10018. The `wiki-xray-mini-app-cardano-explorer-docs` Worker serves `build/mini-apps/xray-cardano-explorer`
+through its exact path and wildcard route. Rspress builds with base `/mini-apps/xray-cardano-explorer/`; Wrangler uploads
 `build/` so requests keep that prefix. The build does not deploy.
